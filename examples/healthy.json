@@ -1,0 +1,15 @@
+{
+  "heartbeat": {
+    "at": 990,
+    "healthy": true
+  },
+  "transport": {
+    "at": 990,
+    "lan": true,
+    "overlay": true
+  },
+  "integrity": {
+    "at": 990,
+    "ok": true
+  }
+}
